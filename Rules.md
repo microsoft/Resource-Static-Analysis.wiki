@@ -1,13 +1,16 @@
-#Rules, what are they good for?
-Needs a lot more work :-)
+#Rules
+Rules are what defines how to check and validate that the data fulfills your requirements. The sample includes a number of rules. 
 
-##Categories
-###Upstream
-* Content
-* Software
+##Context related rules
+* **CommentsContext**,  flags resources that do not have any comment define in the comments section of the resource or where the comment is equal to the SourceString value.
+* **DuplicatedSourceString**, flags resources that contain the same SourceString value.
+* **EmptySourceString**, flags resources that doesn't contain any value in the SourceString section.
+* **EnUsCulture**, flags resources that contains the 'en-us' pattern in the string as this could cause some localizability issues in other cultures.
+* **LongSourceString**, flags resources that contain words with 50 or more characters without spaces, as this type of string usually do not represent a localizable string resource.
+* **PlaceholderInsufficientContext**, flags resources that contain placeholders but not comments. Comments are needed to explain the placeholder so that the translator can create a better translation.
+* **SpecialCharacters**, flags resources that contain special characters and/or numbers only, as this type of strings usually do not represent a localizable string resource.
 
-###Downstream
-* Content
-* Software
+##Functional related rules
+* **DuplicatedResourceId**, flags resources that contain the same Resource Id value.
 
-
+We want to further build out the rule library, and we need you help in doing so.
