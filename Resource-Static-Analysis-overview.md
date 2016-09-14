@@ -9,7 +9,7 @@ The **Resource Static Analysis** is a rule-based expert system designed to autom
 ## Data Source
 The Data Source is where the resources to be validate reside. These can range from standard code resource files, such as .resx, to resources stored in a SQL database – as long as there is a Data Adapter to create the Classification Object.
 
-## Data Adapters & Classification Object.
+## Data Adapters & Classification Object
 The Classification Object (CO) is an object containing a set of properties that are needed for the validation rules to execute on. For example, Source string, Developer comment, Resource ID etc. In order to pass the correct values to the validation engine, there needs to be a Data Adapter to create the correct CO from the Data Source.
 
 ## Validation Rules
