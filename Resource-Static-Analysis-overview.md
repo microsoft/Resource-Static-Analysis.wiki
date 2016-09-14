@@ -1,6 +1,6 @@
 # Resource Static Analysis
 
-The **Resource Static Analysis** is a rule-based expert system designed to automate repetitive validation and analysis tasks on static resources, where the main activity consists of object classification to one or more categories. The focus of this project is to assist developers & engineers with localizable resource analysis in search of potential localizability and internationalization issues.
+The **Resource Static Analysis** is a rule-based expert system designed to automate repetitive validation and analysis tasks on static resources, where the main activity consists of object classification to one or more categories. The focus of this project is to assist developers & engineers with localizable resource analysis and validation in search of potential localizability and internationalization issues.
 
 
 
