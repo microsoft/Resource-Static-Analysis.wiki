@@ -1,6 +1,8 @@
-The rules are where we define the logic for each check and can be created individually based on the scenario that is needed. For example, missing placeholders or tokens, insufficient developer comments, duplicate or missing hotkeys, inconsistent punctuation etc.
+The rules are where we define the logic for each check and can be created individually based on the scenario that is needed. Rules can contain as much checks as you desire or just one simple check. When a rule gets executed by the engine against a resource file, all the checks within it get executed producing an independent output result (_True_ or _False_) in the output file. 
 
-The sample includes a number of rules but we want to further build out the rule library, and we need you help in doing so!
+There are limitless rules that can be implemented using the Resource Static Analysis Engine like missing placeholders or tokens, insufficient developer comments, duplicate or missing hotkeys, inconsistent punctuation, etc.
+
+This sample project includes a number of rules but we want to further build out the rule library, and we need you help in doing so!
 
 ##Context related rules
 * **CommentsContext**,  flags resources that do not have any comment define in the comments section of the resource or where the comment is equal to the SourceString value.
