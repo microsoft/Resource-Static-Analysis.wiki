@@ -4,4 +4,4 @@ The Resource Static Analysis project enables companies and localization supplier
 
 This project also includes a [complete sample](Resource-Static-Analysis-Executor) that is based on what the Microsoft Office team is using to validate that sufficient resource context has been added by the developers in Word, Excel, OneNote, etc.. Validating the context ensures that those resources can be efficiently localized appropriately.
 
-Make a difference, join us on #Slack ![Resource-Static-Analysis Slack channel](https://github.com/Microsoft/Resource-Static-Analysis/blob/master/blob/slack-icon-logo.20x20.png)
+Make a difference, join us on [#Slack](https://resource-analysis.slack.com/signup) ![Resource-Static-Analysis Slack channel](https://github.com/Microsoft/Resource-Static-Analysis/blob/master/blob/slack-icon-logo.20x20.png)
